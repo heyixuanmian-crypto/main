@@ -6,10 +6,9 @@ API_KEY = "gientech@odoo"
 DB = "0530autobackup"
 DATE_FROM = "2026-05-25"
 DATE_TO = "2026-05-30"
-SOURCE_DETAIL_FILE = "5月25日出入库明细.xls"
+SOURCE_DETAIL_FILE = "input/5月25日出入库明细.xls"
 # =========================================
 
-# 兼容现有导入方式
 url = URL
 db = DB
 username = USERNAME

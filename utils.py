@@ -19,7 +19,7 @@ def get_utc_range(date_from, date_to, tz_offset=BUSINESS_TZ_OFFSET):
         dt_from = parse_date(date_from)
         dt_to = parse_date(date_to)
     except ValueError as exc:
-        raise ValueError("日期格式必须为 YYYY-MM-DD") from exc
+        raise ValueError("日期格式必须是 YYYY-MM-DD") from exc
 
     if dt_from > dt_to:
         raise ValueError("date_from 不能大于 date_to")
@@ -66,11 +66,12 @@ def build_output_filename(date_from, date_to):
 
     from_text = f"{dt_from.month}月{dt_from.day}日"
     to_text = f"{dt_to.month}月{dt_to.day}日"
+    timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
 
     if dt_from == dt_to:
-        return f"{from_text}入出庫比較.xlsx"
+        return f"{from_text}入出库比较_{timestamp}.xlsx"
 
-    return f"{from_text}-{to_text}入出庫比較.xlsx"
+    return f"{from_text}-{to_text}入出库比较_{timestamp}.xlsx"
 
 
 def build_detail_sheet_name(date_from, date_to):
@@ -92,10 +93,26 @@ def copy_template(base_dir, template_name, output_name):
     dst = base_path / output_name
 
     if not src.exists():
-        raise FileNotFoundError(f"未找到模板文件: {src}")
+        raise FileNotFoundError(f"模板文件不存在: {src}")
 
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    dst = _ensure_unique_path(dst)
     shutil.copy2(src, dst)
     return dst
+
+
+def _ensure_unique_path(path):
+    if not path.exists():
+        return path
+
+    stem = path.stem
+    suffix = path.suffix
+    counter = 1
+    while True:
+        candidate = path.with_name(f"{stem}_{counter:02d}{suffix}")
+        if not candidate.exists():
+            return candidate
+        counter += 1
 
 
 def get_or_create_sheet(book, sheet_name):
