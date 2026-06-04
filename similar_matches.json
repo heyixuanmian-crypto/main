@@ -1,0 +1,1271 @@
+{
+  "A1-42120-KA/KY3-A0246-D": {
+    "type": "substring",
+    "matches": [
+      {
+        "ref": "19x370x550_A2-39457-KA",
+        "cn": "S45C精板",
+        "en": "S45C plate",
+        "jp": "S45Cプレート"
+      },
+      {
+        "ref": "A1-25562-A",
+        "cn": "离合器套筒",
+        "en": "Clutch sleeve",
+        "jp": "ｸﾗｯﾁｽﾘｰﾌﾞ"
+      },
+      {
+        "ref": "A1-25612-A_P3-99925",
+        "cn": "连杆",
+        "en": "Conection",
+        "jp": "ｺﾈｸｼｮﾝ"
+      },
+      {
+        "ref": "A1-27629-KC-CL",
+        "cn": "上侧刹车（铸件）",
+        "en": "Upper brake (material)",
+        "jp": "上側ブレーキ（鋳物）"
+      },
+      {
+        "ref": "A1-27629-KC-JG",
+        "cn": "上侧刹车(加工)",
+        "en": "Upper brake (processing)",
+        "jp": "上側ブレーキ（加工）"
+      },
+      {
+        "ref": "A1-27630-KA-CL",
+        "cn": "下侧刹车（铸件）",
+        "en": "Lower brake pin bracket(processing)",
+        "jp": "下側ﾌﾞﾚｰｷﾋﾟﾝﾌﾞﾗｹｯﾄ（鋳物）"
+      },
+      {
+        "ref": "A1-27630-KA-JG",
+        "cn": "下侧刹车板(加工)",
+        "en": "Lower brake pin bracket(material)",
+        "jp": "下側ﾌﾞﾚｰｷﾋﾟﾝﾌﾞﾗｹｯﾄ（加工）"
+      },
+      {
+        "ref": "A1-27680",
+        "cn": "离合器离刹板",
+        "en": "Brake disc",
+        "jp": "ﾌﾞﾚｰｷﾃﾞｨｽｸ"
+      },
+      {
+        "ref": "A1-27691",
+        "cn": "平衡块（铸件）",
+        "en": "blance weight(material)",
+        "jp": "ﾊﾞﾗﾝｽｳｴｲﾄ(鋳物)"
+      },
+      {
+        "ref": "A1-27691-KB",
+        "cn": "平衡块（加工）",
+        "en": "blance weight(processing)",
+        "jp": "ﾊﾞﾗﾝｽｳｴｲﾄ(加工)"
+      }
+    ]
+  },
+  "A1-37595-KC/A2-29207/P3-75072": {
+    "type": "substring",
+    "matches": [
+      {
+        "ref": "A1-25562-A",
+        "cn": "离合器套筒",
+        "en": "Clutch sleeve",
+        "jp": "ｸﾗｯﾁｽﾘｰﾌﾞ"
+      },
+      {
+        "ref": "A1-25612-A_P3-99925",
+        "cn": "连杆",
+        "en": "Conection",
+        "jp": "ｺﾈｸｼｮﾝ"
+      },
+      {
+        "ref": "A1-27629-KC-CL",
+        "cn": "上侧刹车（铸件）",
+        "en": "Upper brake (material)",
+        "jp": "上側ブレーキ（鋳物）"
+      },
+      {
+        "ref": "A1-27629-KC-JG",
+        "cn": "上侧刹车(加工)",
+        "en": "Upper brake (processing)",
+        "jp": "上側ブレーキ（加工）"
+      },
+      {
+        "ref": "A1-27630-KA-CL",
+        "cn": "下侧刹车（铸件）",
+        "en": "Lower brake pin bracket(processing)",
+        "jp": "下側ﾌﾞﾚｰｷﾋﾟﾝﾌﾞﾗｹｯﾄ（鋳物）"
+      },
+      {
+        "ref": "A1-27630-KA-JG",
+        "cn": "下侧刹车板(加工)",
+        "en": "Lower brake pin bracket(material)",
+        "jp": "下側ﾌﾞﾚｰｷﾋﾟﾝﾌﾞﾗｹｯﾄ（加工）"
+      },
+      {
+        "ref": "A1-27680",
+        "cn": "离合器离刹板",
+        "en": "Brake disc",
+        "jp": "ﾌﾞﾚｰｷﾃﾞｨｽｸ"
+      },
+      {
+        "ref": "A1-27691",
+        "cn": "平衡块（铸件）",
+        "en": "blance weight(material)",
+        "jp": "ﾊﾞﾗﾝｽｳｴｲﾄ(鋳物)"
+      },
+      {
+        "ref": "A1-27691-KB",
+        "cn": "平衡块（加工）",
+        "en": "blance weight(processing)",
+        "jp": "ﾊﾞﾗﾝｽｳｴｲﾄ(加工)"
+      },
+      {
+        "ref": "A1-28172-CL",
+        "cn": "上刹车板固定座（铸件）",
+        "en": "Upper brake fixing seat (material)",
+        "jp": "上部ブレーキ固定シート（鋳物）"
+      }
+    ]
+  },
+  "A1-41927-KC/KY3-A0243-C": {
+    "type": "substring",
+    "matches": [
+      {
+        "ref": "A1-25562-A",
+        "cn": "离合器套筒",
+        "en": "Clutch sleeve",
+        "jp": "ｸﾗｯﾁｽﾘｰﾌﾞ"
+      },
+      {
+        "ref": "A1-25612-A_P3-99925",
+        "cn": "连杆",
+        "en": "Conection",
+        "jp": "ｺﾈｸｼｮﾝ"
+      },
+      {
+        "ref": "A1-27629-KC-CL",
+        "cn": "上侧刹车（铸件）",
+        "en": "Upper brake (material)",
+        "jp": "上側ブレーキ（鋳物）"
+      },
+      {
+        "ref": "A1-27629-KC-JG",
+        "cn": "上侧刹车(加工)",
+        "en": "Upper brake (processing)",
+        "jp": "上側ブレーキ（加工）"
+      },
+      {
+        "ref": "A1-27630-KA-CL",
+        "cn": "下侧刹车（铸件）",
+        "en": "Lower brake pin bracket(processing)",
+        "jp": "下側ﾌﾞﾚｰｷﾋﾟﾝﾌﾞﾗｹｯﾄ（鋳物）"
+      },
+      {
+        "ref": "A1-27630-KA-JG",
+        "cn": "下侧刹车板(加工)",
+        "en": "Lower brake pin bracket(material)",
+        "jp": "下側ﾌﾞﾚｰｷﾋﾟﾝﾌﾞﾗｹｯﾄ（加工）"
+      },
+      {
+        "ref": "A1-27680",
+        "cn": "离合器离刹板",
+        "en": "Brake disc",
+        "jp": "ﾌﾞﾚｰｷﾃﾞｨｽｸ"
+      },
+      {
+        "ref": "A1-27691",
+        "cn": "平衡块（铸件）",
+        "en": "blance weight(material)",
+        "jp": "ﾊﾞﾗﾝｽｳｴｲﾄ(鋳物)"
+      },
+      {
+        "ref": "A1-27691-KB",
+        "cn": "平衡块（加工）",
+        "en": "blance weight(processing)",
+        "jp": "ﾊﾞﾗﾝｽｳｴｲﾄ(加工)"
+      },
+      {
+        "ref": "A1-28172-CL",
+        "cn": "上刹车板固定座（铸件）",
+        "en": "Upper brake fixing seat (material)",
+        "jp": "上部ブレーキ固定シート（鋳物）"
+      }
+    ]
+  },
+  "FRN112ES_ZJ": {
+    "type": "substring",
+    "matches": [
+      {
+        "ref": "A3-35121-ZJG",
+        "cn": "蜗杆（追加工）",
+        "en": "蜗杆（追加工）",
+        "jp": "蜗杆（追加工）"
+      },
+      {
+        "ref": "VGIS-ZZZJ50-52",
+        "cn": "送料机 VGI可移动夹头左夹",
+        "en": "送料机 VGI可移动夹头左夹",
+        "jp": "送料机 VGI可移动夹头左夹"
+      },
+      {
+        "ref": "VGIS-ZZZJ51-52",
+        "cn": "送料机 VGI可移动夹头右夹",
+        "en": "送料机 VGI可移动夹头右夹",
+        "jp": "送料机 VGI可移动夹头右夹"
+      }
+    ]
+  },
+  "BGS-5_5KVA_380/200V/220V_TMB": {
+    "type": "substring",
+    "matches": [
+      {
+        "ref": "0.05-0.1_0.2-0.3_0.45-0.6",
+        "cn": "压力表 1MPa 1/8或1/4",
+        "en": "Pressure Gauge 1MPa 1/8 or 1/4",
+        "jp": "圧力計 1MPa 1/8 または 1/4"
+      },
+      {
+        "ref": "015901BA",
+        "cn": "控制板（维修用）",
+        "en": "Control Board (forrepair)",
+        "jp": "制御盤（サービス用）"
+      },
+      {
+        "ref": "045-02-02",
+        "cn": "高压接头",
+        "en": "High pressure nipple",
+        "jp": "高圧ニップル"
+      },
+      {
+        "ref": "045-02-04",
+        "cn": "高压接头",
+        "en": "High pressure nipple",
+        "jp": "高圧ニップル"
+      },
+      {
+        "ref": "045-08-12",
+        "cn": "高压接头",
+        "en": "High pressure nipple",
+        "jp": "高圧ニップル"
+      },
+      {
+        "ref": "045-12-12",
+        "cn": "高压接头",
+        "en": "High pressure nipple",
+        "jp": "高圧ニップル"
+      },
+      {
+        "ref": "1000H150G",
+        "cn": "同步带",
+        "en": "同步带",
+        "jp": "同步带"
+      },
+      {
+        "ref": "1020H150G",
+        "cn": "同步带",
+        "en": "Timing belt",
+        "jp": "タイミングベルト"
+      },
+      {
+        "ref": "105x1.2x16",
+        "cn": "切割片（50片/包）",
+        "en": "Cutting Discs (50 pcs/pack)",
+        "jp": "カッティングディスク（50枚入り／パック）"
+      },
+      {
+        "ref": "10x130x140_P3-63945-A",
+        "cn": "S45C精板",
+        "en": "S45C plate",
+        "jp": "S45Cプレート"
+      }
+    ]
+  },
+  "E4-03424": {
+    "type": "substring",
+    "matches": [
+      {
+        "ref": "E4-01805-A",
+        "cn": "航空插头安装板",
+        "en": "aviation connector mounting plate",
+        "jp": "航空コネクタ取付板"
+      },
+      {
+        "ref": "E4-01836",
+        "cn": "L板",
+        "en": "L-shaped plate",
+        "jp": "Lプレート"
+      },
+      {
+        "ref": "E4-02037",
+        "cn": "钣金",
+        "en": "Sheet metal",
+        "jp": "板金"
+      },
+      {
+        "ref": "E4-02037-特",
+        "cn": "安装板",
+        "en": "安装板",
+        "jp": "安装板"
+      },
+      {
+        "ref": "E4-02662",
+        "cn": "钣金",
+        "en": "metal plate",
+        "jp": "板金"
+      },
+      {
+        "ref": "E4-03079",
+        "cn": "门锁安装钣金(出口韩)",
+        "en": "Door lock installation sheet metal (export to Korea)",
+        "jp": "ドアロックの設置板金属（韓国向け）"
+      },
+      {
+        "ref": "E4-03080",
+        "cn": "门锁安装钣金（出口韩）",
+        "en": "Door lock installation sheet metal (export to Korea)",
+        "jp": "ドアロックの設置板金属（韓国向け）"
+      },
+      {
+        "ref": "E4-03110",
+        "cn": "地线铜排(宽)",
+        "en": "Grounding copper bar(wide)",
+        "jp": "銅棒の接地(広い)"
+      },
+      {
+        "ref": "E4-03111",
+        "cn": "地线铜排",
+        "en": "Grounding copper bar",
+        "jp": "銅棒の接地"
+      },
+      {
+        "ref": "E4-03414-A",
+        "cn": "SRF显示器面板（SRF用）",
+        "en": "SRF Display Panel(used for SRF)",
+        "jp": "SRF表示パネル（SRF用）"
+      }
+    ]
+  },
+  "A1-49887/A1-49780-KD/A1-49782": {
+    "type": "substring",
+    "matches": [
+      {
+        "ref": "A1-25562-A",
+        "cn": "离合器套筒",
+        "en": "Clutch sleeve",
+        "jp": "ｸﾗｯﾁｽﾘｰﾌﾞ"
+      },
+      {
+        "ref": "A1-25612-A_P3-99925",
+        "cn": "连杆",
+        "en": "Conection",
+        "jp": "ｺﾈｸｼｮﾝ"
+      },
+      {
+        "ref": "A1-27629-KC-CL",
+        "cn": "上侧刹车（铸件）",
+        "en": "Upper brake (material)",
+        "jp": "上側ブレーキ（鋳物）"
+      },
+      {
+        "ref": "A1-27629-KC-JG",
+        "cn": "上侧刹车(加工)",
+        "en": "Upper brake (processing)",
+        "jp": "上側ブレーキ（加工）"
+      },
+      {
+        "ref": "A1-27630-KA-CL",
+        "cn": "下侧刹车（铸件）",
+        "en": "Lower brake pin bracket(processing)",
+        "jp": "下側ﾌﾞﾚｰｷﾋﾟﾝﾌﾞﾗｹｯﾄ（鋳物）"
+      },
+      {
+        "ref": "A1-27630-KA-JG",
+        "cn": "下侧刹车板(加工)",
+        "en": "Lower brake pin bracket(material)",
+        "jp": "下側ﾌﾞﾚｰｷﾋﾟﾝﾌﾞﾗｹｯﾄ（加工）"
+      },
+      {
+        "ref": "A1-27680",
+        "cn": "离合器离刹板",
+        "en": "Brake disc",
+        "jp": "ﾌﾞﾚｰｷﾃﾞｨｽｸ"
+      },
+      {
+        "ref": "A1-27691",
+        "cn": "平衡块（铸件）",
+        "en": "blance weight(material)",
+        "jp": "ﾊﾞﾗﾝｽｳｴｲﾄ(鋳物)"
+      },
+      {
+        "ref": "A1-27691-KB",
+        "cn": "平衡块（加工）",
+        "en": "blance weight(processing)",
+        "jp": "ﾊﾞﾗﾝｽｳｴｲﾄ(加工)"
+      },
+      {
+        "ref": "A1-28172-CL",
+        "cn": "上刹车板固定座（铸件）",
+        "en": "Upper brake fixing seat (material)",
+        "jp": "上部ブレーキ固定シート（鋳物）"
+      }
+    ]
+  },
+  "KY4-A0164/KY4-A0165/KY4-A0166": {
+    "type": "substring",
+    "matches": [
+      {
+        "ref": "20x170x235_KY4-F0116",
+        "cn": "S45C精板（C1倒角）",
+        "en": "S45C plate(C1 chamfer)",
+        "jp": "S45Cプレート(c1面取り）"
+      },
+      {
+        "ref": "A1-46066-C/KY4-A0168-A/K4-14256-JG",
+        "cn": "底座(加工)",
+        "en": "底座(加工)",
+        "jp": "底座(加工)"
+      },
+      {
+        "ref": "KY4-081029",
+        "cn": "左侧钣金箱盖板",
+        "en": "Left duct cover",
+        "jp": "左側板金カバープレート"
+      },
+      {
+        "ref": "KY4-090217",
+        "cn": "盖",
+        "en": "cover",
+        "jp": "カバー"
+      },
+      {
+        "ref": "KY4-091110",
+        "cn": "螺杆套",
+        "en": "screw sleeve",
+        "jp": "スクリュースリーブ"
+      },
+      {
+        "ref": "KY4-091111-A",
+        "cn": "螺丝杆",
+        "en": "screw",
+        "jp": "スクリュー"
+      },
+      {
+        "ref": "KY4-100110",
+        "cn": "分配器",
+        "en": "junction",
+        "jp": "ジャンクション"
+      },
+      {
+        "ref": "KY4-A0114-A",
+        "cn": "小分配器",
+        "en": "junction",
+        "jp": "ジャンクション"
+      },
+      {
+        "ref": "KY4-A0115-C",
+        "cn": "电磁阀支架",
+        "en": "solenoid valve bracket",
+        "jp": "ソレノイド バルブ ブラケット"
+      },
+      {
+        "ref": "KY4-A0116",
+        "cn": "挂钩",
+        "en": "Air gun hook",
+        "jp": "エアガンフック"
+      }
+    ]
+  },
+  "A1-46066-C/KY4-A0168-C": {
+    "type": "substring",
+    "matches": [
+      {
+        "ref": "1200CW",
+        "cn": "水砂",
+        "en": "Water sand",
+        "jp": "水と砂"
+      },
+      {
+        "ref": "1/2INCH-300PSI",
+        "cn": "PVC高压气管",
+        "en": "PVC high-pressure gas pipe",
+        "jp": "PVC高圧ホース"
+      },
+      {
+        "ref": "1/4-1/8_CU",
+        "cn": "铜外丝",
+        "en": "Copper outer nipple",
+        "jp": "銅の外のニップル"
+      },
+      {
+        "ref": "1/4L_CU",
+        "cn": "铜直角外丝",
+        "en": "L-Copper outer nipple",
+        "jp": "L-銅の外のニップル"
+      },
+      {
+        "ref": "1/8-1/4_CU",
+        "cn": "铜内外丝(长)",
+        "en": "Copper bushing nipple",
+        "jp": "銅のブッシングニップル"
+      },
+      {
+        "ref": "1/8-1/8_CU",
+        "cn": "铜内外丝(铜直通接头)",
+        "en": "Copper bushing nipple",
+        "jp": "銅のブッシングニップル"
+      },
+      {
+        "ref": "1/8_CU",
+        "cn": "铜外丝",
+        "en": "Copper outer nipple",
+        "jp": "銅の外のニップル"
+      },
+      {
+        "ref": "2000CW",
+        "cn": "水砂",
+        "en": "Water sand",
+        "jp": "水と砂"
+      },
+      {
+        "ref": "22322EKW33.C2",
+        "cn": "轴承",
+        "en": "bearing",
+        "jp": "ベアリング"
+      },
+      {
+        "ref": "250x50x30_X4-C00004",
+        "cn": "S45C精板",
+        "en": "S45C_plate",
+        "jp": "S45Cプレート"
+      }
+    ]
+  },
+  "A1-48672-H/K4-26773/K3-17420": {
+    "type": "substring",
+    "matches": [
+      {
+        "ref": "1000H150G",
+        "cn": "同步带",
+        "en": "同步带",
+        "jp": "同步带"
+      },
+      {
+        "ref": "1020H150G",
+        "cn": "同步带",
+        "en": "Timing belt",
+        "jp": "タイミングベルト"
+      },
+      {
+        "ref": "1/2INCH-300PSI",
+        "cn": "PVC高压气管",
+        "en": "PVC high-pressure gas pipe",
+        "jp": "PVC高圧ホース"
+      },
+      {
+        "ref": "1/2W_3.3_OHM",
+        "cn": "电阻",
+        "en": "Resistor",
+        "jp": "抵抗"
+      },
+      {
+        "ref": "1LE0003-1DB21-8AA4-ZN01_11KW_50HZ_200V",
+        "cn": "电机(200V)",
+        "en": "motor(200V)",
+        "jp": "モーター(200V)"
+      },
+      {
+        "ref": "1LE0003-IDB43-3AA4-ZN01-4-B3-15KW-50HZ-380V",
+        "cn": "电机(380V)",
+        "en": "motor(380V)",
+        "jp": "モーター(380V)"
+      },
+      {
+        "ref": "200-20PH",
+        "cn": "接头",
+        "en": "Joint",
+        "jp": "関節"
+      },
+      {
+        "ref": "250HP-S8M1880",
+        "cn": "同步带",
+        "en": "Timing belt",
+        "jp": "タイミングベルト"
+      },
+      {
+        "ref": "2F-2.5xD2.5x50Lx20_HRC55",
+        "cn": "麻花钻(HGK)",
+        "en": "twist drill",
+        "jp": "ツイストドリル"
+      },
+      {
+        "ref": "310H100G",
+        "cn": "同步带",
+        "en": "同步带",
+        "jp": "同步带"
+      }
+    ]
+  },
+  "HBPV-3D4-VD1-45A2-C2.2K-4P": {
+    "type": "substring",
+    "matches": [
+      {
+        "ref": "HBPV-3D4-VD1-45A2-C 2.2KW-4P(380V50HZ)/QTM31-25F-2.2-3-S1388-380V",
+        "cn": "ﾄﾖﾎﾟﾝﾌﾟ(2.2KW4P 端子箱左)/油泵马达(380V)",
+        "en": " pump motor",
+        "jp": "ﾎﾟﾝﾌﾟﾓｰﾀ(380V)"
+      },
+      {
+        "ref": "HBPV-3E4L-VD1-45A3-C _380V50HZ/QTM31-25F-4.0-3-S1388-G_380V",
+        "cn": "油泵马达(380V50Hz)",
+        "en": "pump(380V50Hz)",
+        "jp": "ポンプ(380V50Hz)"
+      },
+      {
+        "ref": "KQ2VD10-02S",
+        "cn": "双通用弯头",
+        "en": "Double Universal elbow",
+        "jp": "ﾀﾞﾌﾞﾙﾕﾆﾊﾞｰｻﾙｴﾙﾎﾞ"
+      },
+      {
+        "ref": "KQ2VD10-04AS",
+        "cn": "双通用弯管接头",
+        "en": "Double universal elbow",
+        "jp": "ﾀﾞﾌﾞﾙﾕﾆﾊﾞｰｻﾙｴﾙﾎﾞ"
+      }
+    ]
+  },
+  "XG8-C0003": {
+    "type": "substring",
+    "matches": [
+      {
+        "ref": "XB1-C0003",
+        "cn": "前左导柱护罩",
+        "en": "前左导柱护罩",
+        "jp": "前左导柱护罩"
+      },
+      {
+        "ref": "XB2-C0003-A",
+        "cn": "加工油箱基座",
+        "en": "Oil tank base",
+        "jp": "加工油ベース"
+      },
+      {
+        "ref": "XB8-C0003-A",
+        "cn": "盖板",
+        "en": "盖板",
+        "jp": "盖板"
+      },
+      {
+        "ref": "XF-C0003",
+        "cn": "透明板",
+        "en": "Transparent plate",
+        "jp": "透明版"
+      },
+      {
+        "ref": "XG8-C0001",
+        "cn": "工作台",
+        "en": "Bolster",
+        "jp": "ボルスター"
+      },
+      {
+        "ref": "XG8-C0002",
+        "cn": "工作台",
+        "en": "Bolster",
+        "jp": "ボルスター"
+      },
+      {
+        "ref": "XG8-C0003-CL",
+        "cn": "工作台(铸件)",
+        "en": "Bolster(material)",
+        "jp": "ボルスター(鋳物)"
+      },
+      {
+        "ref": "XG8-C0003-JG",
+        "cn": "工作台(加工)",
+        "en": "Bolster(processing)",
+        "jp": "ボルスター(加工)"
+      },
+      {
+        "ref": "XG8-C0005",
+        "cn": "工作台",
+        "en": "工作台",
+        "jp": "工作台"
+      },
+      {
+        "ref": "XG8-C0007",
+        "cn": "工作台（加工）",
+        "en": "工作台（加工）",
+        "jp": "工作台（加工）"
+      }
+    ]
+  },
+  "KMP_CN_ELECTRICSHOCKHAZARDSTIC": {
+    "type": "substring",
+    "matches": [
+      {
+        "ref": "6001CN",
+        "cn": "滤毒盒",
+        "en": "Filter cartridge",
+        "jp": "フィルターカートリッジ"
+      },
+      {
+        "ref": "CN-4-1/8",
+        "cn": "油管接头",
+        "en": "Oil hose nipple",
+        "jp": "オイルホースニップル"
+      },
+      {
+        "ref": "CNHM05-6075-17_200V",
+        "cn": "滑块调节马达",
+        "en": "Motor",
+        "jp": "スライドアジャストモーター"
+      },
+      {
+        "ref": "CNHM05-6075-17_380V",
+        "cn": "滑块调节马达",
+        "en": "Motor",
+        "jp": "スライドアジャストモーター"
+      },
+      {
+        "ref": "FCN-360C048-B",
+        "cn": "连接器罩（新款SRF用）",
+        "en": "Connector cover (for new SRF model)",
+        "jp": "コネクタカバー（新しいSRFモデル用）"
+      },
+      {
+        "ref": "FCN-361J048-AU",
+        "cn": "连接器（新款SRF用）",
+        "en": "Connector (for new SRF model)",
+        "jp": "コネクタ（新しいSRFモデル用）"
+      },
+      {
+        "ref": "KMP_CN_AIR",
+        "cn": "塑料铭牌(中文：空气)",
+        "en": "Plastic nameplate (Chinese: Air)",
+        "jp": "プラスチック銘板（中国語：エアー）"
+      },
+      {
+        "ref": "KMP_CN_AIRDRAIN",
+        "cn": "塑料铭牌(中文：排气阀)",
+        "en": "Plastic nameplate (Chinese: exhaust valve)",
+        "jp": "プラスチック銘板（中国語：排気弁）"
+      },
+      {
+        "ref": "KMP_CN_AIRPRESSURE",
+        "cn": "塑料铭牌（气压)",
+        "en": "Plastic nameplate：AIR PRESSURE",
+        "jp": "プラスチック名板：気圧"
+      },
+      {
+        "ref": "KMP_CN_ANTIBACK_CLAMP_UNLAMP",
+        "cn": "铭牌(塑料)材料防滑装置",
+        "en": "data plate：ANTIBACK CLAMP UNLAMP",
+        "jp": "銘板　材料装置"
+      }
+    ]
+  },
+  "1LE0003-IDB43-3AA4-4-15KW-380V": {
+    "type": "substring",
+    "matches": [
+      {
+        "ref": "1LE0003-1DB21-8AA4-ZN01_11KW_50HZ_200V",
+        "cn": "电机(200V)",
+        "en": "motor(200V)",
+        "jp": "モーター(200V)"
+      },
+      {
+        "ref": "1LE0003-1EB41-8AA4-ZN01_22KW-200V",
+        "cn": "电机(200V)",
+        "en": "Siemens motor(200V)",
+        "jp": "シーメンスモーター(200v)"
+      },
+      {
+        "ref": "1LE0003-IDB41-8AA4-15KW-200V",
+        "cn": "电机(200V)",
+        "en": "motor(200V)",
+        "jp": "モーター(200V)"
+      },
+      {
+        "ref": "1LE0003-IDB43-3AA4-ZN01-4-B3-15KW-50HZ-380V",
+        "cn": "电机(380V)",
+        "en": "motor(380V)",
+        "jp": "モーター(380V)"
+      },
+      {
+        "ref": "ILE0003-2AB43-3AA4-ZN01-4-B3-30KW-50HZ-380V",
+        "cn": "电机(380V)",
+        "en": "motor(380V)",
+        "jp": "モーター(380V)"
+      },
+      {
+        "ref": "ILE0003-IDB23-3AA4-ZN01-4-B3-11KW-50HZ-380V",
+        "cn": "电机(380V)",
+        "en": "motor(380V)",
+        "jp": "モーター(380V)"
+      },
+      {
+        "ref": "ILE0003-IEB43-3AA4-ZN01-4-B3-22KW-50HZ-380V",
+        "cn": "电机(380V)",
+        "en": "Siemens motor(380V)",
+        "jp": "シーメンスモーター(380v)"
+      }
+    ]
+  },
+  "KMP_CN_Do_not_open_the_door_wh": {
+    "type": "substring",
+    "matches": [
+      {
+        "ref": "6001CN",
+        "cn": "滤毒盒",
+        "en": "Filter cartridge",
+        "jp": "フィルターカートリッジ"
+      },
+      {
+        "ref": "CN-4-1/8",
+        "cn": "油管接头",
+        "en": "Oil hose nipple",
+        "jp": "オイルホースニップル"
+      },
+      {
+        "ref": "CNHM05-6075-17_200V",
+        "cn": "滑块调节马达",
+        "en": "Motor",
+        "jp": "スライドアジャストモーター"
+      },
+      {
+        "ref": "CNHM05-6075-17_380V",
+        "cn": "滑块调节马达",
+        "en": "Motor",
+        "jp": "スライドアジャストモーター"
+      },
+      {
+        "ref": "Down_jacket",
+        "cn": "羽绒服",
+        "en": "Down jacket",
+        "jp": "ダウンジャケット"
+      },
+      {
+        "ref": "FCN-360C048-B",
+        "cn": "连接器罩（新款SRF用）",
+        "en": "Connector cover (for new SRF model)",
+        "jp": "コネクタカバー（新しいSRFモデル用）"
+      },
+      {
+        "ref": "FCN-361J048-AU",
+        "cn": "连接器（新款SRF用）",
+        "en": "Connector (for new SRF model)",
+        "jp": "コネクタ（新しいSRFモデル用）"
+      },
+      {
+        "ref": "KMP_CN_AIR",
+        "cn": "塑料铭牌(中文：空气)",
+        "en": "Plastic nameplate (Chinese: Air)",
+        "jp": "プラスチック銘板（中国語：エアー）"
+      },
+      {
+        "ref": "KMP_CN_AIRDRAIN",
+        "cn": "塑料铭牌(中文：排气阀)",
+        "en": "Plastic nameplate (Chinese: exhaust valve)",
+        "jp": "プラスチック銘板（中国語：排気弁）"
+      },
+      {
+        "ref": "KMP_CN_AIRPRESSURE",
+        "cn": "塑料铭牌（气压)",
+        "en": "Plastic nameplate：AIR PRESSURE",
+        "jp": "プラスチック名板：気圧"
+      }
+    ]
+  },
+  "KMP_CN_Do_not_put_your_hands_i": {
+    "type": "substring",
+    "matches": [
+      {
+        "ref": "6001CN",
+        "cn": "滤毒盒",
+        "en": "Filter cartridge",
+        "jp": "フィルターカートリッジ"
+      },
+      {
+        "ref": "CN-4-1/8",
+        "cn": "油管接头",
+        "en": "Oil hose nipple",
+        "jp": "オイルホースニップル"
+      },
+      {
+        "ref": "CNHM05-6075-17_200V",
+        "cn": "滑块调节马达",
+        "en": "Motor",
+        "jp": "スライドアジャストモーター"
+      },
+      {
+        "ref": "CNHM05-6075-17_380V",
+        "cn": "滑块调节马达",
+        "en": "Motor",
+        "jp": "スライドアジャストモーター"
+      },
+      {
+        "ref": "Down_jacket",
+        "cn": "羽绒服",
+        "en": "Down jacket",
+        "jp": "ダウンジャケット"
+      },
+      {
+        "ref": "FCN-360C048-B",
+        "cn": "连接器罩（新款SRF用）",
+        "en": "Connector cover (for new SRF model)",
+        "jp": "コネクタカバー（新しいSRFモデル用）"
+      },
+      {
+        "ref": "FCN-361J048-AU",
+        "cn": "连接器（新款SRF用）",
+        "en": "Connector (for new SRF model)",
+        "jp": "コネクタ（新しいSRFモデル用）"
+      },
+      {
+        "ref": "KMP_CN_AIR",
+        "cn": "塑料铭牌(中文：空气)",
+        "en": "Plastic nameplate (Chinese: Air)",
+        "jp": "プラスチック銘板（中国語：エアー）"
+      },
+      {
+        "ref": "KMP_CN_AIRDRAIN",
+        "cn": "塑料铭牌(中文：排气阀)",
+        "en": "Plastic nameplate (Chinese: exhaust valve)",
+        "jp": "プラスチック銘板（中国語：排気弁）"
+      },
+      {
+        "ref": "KMP_CN_AIRPRESSURE",
+        "cn": "塑料铭牌（气压)",
+        "en": "Plastic nameplate：AIR PRESSURE",
+        "jp": "プラスチック名板：気圧"
+      }
+    ]
+  },
+  "KMP_CN_Clean_the_absorption_fi": {
+    "type": "substring",
+    "matches": [
+      {
+        "ref": "6001CN",
+        "cn": "滤毒盒",
+        "en": "Filter cartridge",
+        "jp": "フィルターカートリッジ"
+      },
+      {
+        "ref": "CN-4-1/8",
+        "cn": "油管接头",
+        "en": "Oil hose nipple",
+        "jp": "オイルホースニップル"
+      },
+      {
+        "ref": "CNHM05-6075-17_200V",
+        "cn": "滑块调节马达",
+        "en": "Motor",
+        "jp": "スライドアジャストモーター"
+      },
+      {
+        "ref": "CNHM05-6075-17_380V",
+        "cn": "滑块调节马达",
+        "en": "Motor",
+        "jp": "スライドアジャストモーター"
+      },
+      {
+        "ref": "FCN-360C048-B",
+        "cn": "连接器罩（新款SRF用）",
+        "en": "Connector cover (for new SRF model)",
+        "jp": "コネクタカバー（新しいSRFモデル用）"
+      },
+      {
+        "ref": "FCN-361J048-AU",
+        "cn": "连接器（新款SRF用）",
+        "en": "Connector (for new SRF model)",
+        "jp": "コネクタ（新しいSRFモデル用）"
+      },
+      {
+        "ref": "KMP_CN_AIR",
+        "cn": "塑料铭牌(中文：空气)",
+        "en": "Plastic nameplate (Chinese: Air)",
+        "jp": "プラスチック銘板（中国語：エアー）"
+      },
+      {
+        "ref": "KMP_CN_AIRDRAIN",
+        "cn": "塑料铭牌(中文：排气阀)",
+        "en": "Plastic nameplate (Chinese: exhaust valve)",
+        "jp": "プラスチック銘板（中国語：排気弁）"
+      },
+      {
+        "ref": "KMP_CN_AIRPRESSURE",
+        "cn": "塑料铭牌（气压)",
+        "en": "Plastic nameplate：AIR PRESSURE",
+        "jp": "プラスチック名板：気圧"
+      },
+      {
+        "ref": "KMP_CN_ANTIBACK_CLAMP_UNLAMP",
+        "cn": "铭牌(塑料)材料防滑装置",
+        "en": "data plate：ANTIBACK CLAMP UNLAMP",
+        "jp": "銘板　材料装置"
+      }
+    ]
+  },
+  "KMP_CN_Replace_the_fitted_filt": {
+    "type": "substring",
+    "matches": [
+      {
+        "ref": "6001CN",
+        "cn": "滤毒盒",
+        "en": "Filter cartridge",
+        "jp": "フィルターカートリッジ"
+      },
+      {
+        "ref": "CN-4-1/8",
+        "cn": "油管接头",
+        "en": "Oil hose nipple",
+        "jp": "オイルホースニップル"
+      },
+      {
+        "ref": "CNHM05-6075-17_200V",
+        "cn": "滑块调节马达",
+        "en": "Motor",
+        "jp": "スライドアジャストモーター"
+      },
+      {
+        "ref": "CNHM05-6075-17_380V",
+        "cn": "滑块调节马达",
+        "en": "Motor",
+        "jp": "スライドアジャストモーター"
+      },
+      {
+        "ref": "FCN-360C048-B",
+        "cn": "连接器罩（新款SRF用）",
+        "en": "Connector cover (for new SRF model)",
+        "jp": "コネクタカバー（新しいSRFモデル用）"
+      },
+      {
+        "ref": "FCN-361J048-AU",
+        "cn": "连接器（新款SRF用）",
+        "en": "Connector (for new SRF model)",
+        "jp": "コネクタ（新しいSRFモデル用）"
+      },
+      {
+        "ref": "KMP_CN_AIR",
+        "cn": "塑料铭牌(中文：空气)",
+        "en": "Plastic nameplate (Chinese: Air)",
+        "jp": "プラスチック銘板（中国語：エアー）"
+      },
+      {
+        "ref": "KMP_CN_AIRDRAIN",
+        "cn": "塑料铭牌(中文：排气阀)",
+        "en": "Plastic nameplate (Chinese: exhaust valve)",
+        "jp": "プラスチック銘板（中国語：排気弁）"
+      },
+      {
+        "ref": "KMP_CN_AIRPRESSURE",
+        "cn": "塑料铭牌（气压)",
+        "en": "Plastic nameplate：AIR PRESSURE",
+        "jp": "プラスチック名板：気圧"
+      },
+      {
+        "ref": "KMP_CN_ANTIBACK_CLAMP_UNLAMP",
+        "cn": "铭牌(塑料)材料防滑装置",
+        "en": "data plate：ANTIBACK CLAMP UNLAMP",
+        "jp": "銘板　材料装置"
+      }
+    ]
+  },
+  "PS208 0.25-0.15": {
+    "type": "substring",
+    "matches": [
+      {
+        "ref": "0.05-0.1_0.2-0.3_0.45-0.6",
+        "cn": "压力表 1MPa 1/8或1/4",
+        "en": "Pressure Gauge 1MPa 1/8 or 1/4",
+        "jp": "圧力計 1MPa 1/8 または 1/4"
+      },
+      {
+        "ref": "010-02-02",
+        "cn": "高压接头1/8",
+        "en": "High pressure nipple：1/8",
+        "jp": "高圧ニップル1/8"
+      },
+      {
+        "ref": "010-02-04",
+        "cn": "高压接头",
+        "en": "High pressure nipple",
+        "jp": "高圧ニップル"
+      },
+      {
+        "ref": "010-04-04",
+        "cn": "高压接头",
+        "en": "High pressure nipple",
+        "jp": "高圧ニップル"
+      },
+      {
+        "ref": "010-06-06",
+        "cn": "高压接头",
+        "en": "High pressure nipple",
+        "jp": "高圧ニップル"
+      },
+      {
+        "ref": "015901BA",
+        "cn": "控制板（维修用）",
+        "en": "Control Board (forrepair)",
+        "jp": "制御盤（サービス用）"
+      },
+      {
+        "ref": "045-02-02",
+        "cn": "高压接头",
+        "en": "High pressure nipple",
+        "jp": "高圧ニップル"
+      },
+      {
+        "ref": "045-02-04",
+        "cn": "高压接头",
+        "en": "High pressure nipple",
+        "jp": "高圧ニップル"
+      },
+      {
+        "ref": "045-08-12",
+        "cn": "高压接头",
+        "en": "High pressure nipple",
+        "jp": "高圧ニップル"
+      },
+      {
+        "ref": "045-12-12",
+        "cn": "高压接头",
+        "en": "High pressure nipple",
+        "jp": "高圧ニップル"
+      }
+    ]
+  },
+  "KMP_CN_Automation lubrication_s": {
+    "type": "substring",
+    "matches": [
+      {
+        "ref": "6001CN",
+        "cn": "滤毒盒",
+        "en": "Filter cartridge",
+        "jp": "フィルターカートリッジ"
+      },
+      {
+        "ref": "CN-4-1/8",
+        "cn": "油管接头",
+        "en": "Oil hose nipple",
+        "jp": "オイルホースニップル"
+      },
+      {
+        "ref": "CNHM05-6075-17_200V",
+        "cn": "滑块调节马达",
+        "en": "Motor",
+        "jp": "スライドアジャストモーター"
+      },
+      {
+        "ref": "CNHM05-6075-17_380V",
+        "cn": "滑块调节马达",
+        "en": "Motor",
+        "jp": "スライドアジャストモーター"
+      },
+      {
+        "ref": "FCN-360C048-B",
+        "cn": "连接器罩（新款SRF用）",
+        "en": "Connector cover (for new SRF model)",
+        "jp": "コネクタカバー（新しいSRFモデル用）"
+      },
+      {
+        "ref": "FCN-361J048-AU",
+        "cn": "连接器（新款SRF用）",
+        "en": "Connector (for new SRF model)",
+        "jp": "コネクタ（新しいSRFモデル用）"
+      },
+      {
+        "ref": "KMP_CN_AIR",
+        "cn": "塑料铭牌(中文：空气)",
+        "en": "Plastic nameplate (Chinese: Air)",
+        "jp": "プラスチック銘板（中国語：エアー）"
+      },
+      {
+        "ref": "KMP_CN_AIRDRAIN",
+        "cn": "塑料铭牌(中文：排气阀)",
+        "en": "Plastic nameplate (Chinese: exhaust valve)",
+        "jp": "プラスチック銘板（中国語：排気弁）"
+      },
+      {
+        "ref": "KMP_CN_AIRPRESSURE",
+        "cn": "塑料铭牌（气压)",
+        "en": "Plastic nameplate：AIR PRESSURE",
+        "jp": "プラスチック名板：気圧"
+      },
+      {
+        "ref": "KMP_CN_ANTIBACK_CLAMP_UNLAMP",
+        "cn": "铭牌(塑料)材料防滑装置",
+        "en": "data plate：ANTIBACK CLAMP UNLAMP",
+        "jp": "銘板　材料装置"
+      }
+    ]
+  },
+  "A1-46066-C/A1-46137-/KY3-M0111": {
+    "type": "substring",
+    "matches": [
+      {
+        "ref": "1200CW",
+        "cn": "水砂",
+        "en": "Water sand",
+        "jp": "水と砂"
+      },
+      {
+        "ref": "1/2INCH-300PSI",
+        "cn": "PVC高压气管",
+        "en": "PVC high-pressure gas pipe",
+        "jp": "PVC高圧ホース"
+      },
+      {
+        "ref": "1/4-1/8_CU",
+        "cn": "铜外丝",
+        "en": "Copper outer nipple",
+        "jp": "銅の外のニップル"
+      },
+      {
+        "ref": "1/4L_CU",
+        "cn": "铜直角外丝",
+        "en": "L-Copper outer nipple",
+        "jp": "L-銅の外のニップル"
+      },
+      {
+        "ref": "1/8-1/4_CU",
+        "cn": "铜内外丝(长)",
+        "en": "Copper bushing nipple",
+        "jp": "銅のブッシングニップル"
+      },
+      {
+        "ref": "1/8-1/8_CU",
+        "cn": "铜内外丝(铜直通接头)",
+        "en": "Copper bushing nipple",
+        "jp": "銅のブッシングニップル"
+      },
+      {
+        "ref": "1/8_CU",
+        "cn": "铜外丝",
+        "en": "Copper outer nipple",
+        "jp": "銅の外のニップル"
+      },
+      {
+        "ref": "2000CW",
+        "cn": "水砂",
+        "en": "Water sand",
+        "jp": "水と砂"
+      },
+      {
+        "ref": "22322EKW33.C2",
+        "cn": "轴承",
+        "en": "bearing",
+        "jp": "ベアリング"
+      },
+      {
+        "ref": "250x50x30_X4-C00004",
+        "cn": "S45C精板",
+        "en": "S45C_plate",
+        "jp": "S45Cプレート"
+      }
+    ]
+  }
+}

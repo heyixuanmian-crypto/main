@@ -1,0 +1,359 @@
+{
+  "A1-42120-KA/KY3-A0246-D": [
+    {
+      "ref": "19x370x550_A2-39457-KA",
+      "cn": "S45C精板",
+      "en": "S45C plate"
+    },
+    {
+      "ref": "A1-25562-A",
+      "cn": "离合器套筒",
+      "en": "Clutch sleeve"
+    },
+    {
+      "ref": "A1-25612-A_P3-99925",
+      "cn": "连杆",
+      "en": "Conection"
+    }
+  ],
+  "A1-37595-KC/A2-29207/P3-75072": [
+    {
+      "ref": "A1-25562-A",
+      "cn": "离合器套筒",
+      "en": "Clutch sleeve"
+    },
+    {
+      "ref": "A1-25612-A_P3-99925",
+      "cn": "连杆",
+      "en": "Conection"
+    },
+    {
+      "ref": "A1-27629-KC-CL",
+      "cn": "上侧刹车（铸件）",
+      "en": "Upper brake (material)"
+    }
+  ],
+  "A1-41927-KC/KY3-A0243-C": [
+    {
+      "ref": "A1-25562-A",
+      "cn": "离合器套筒",
+      "en": "Clutch sleeve"
+    },
+    {
+      "ref": "A1-25612-A_P3-99925",
+      "cn": "连杆",
+      "en": "Conection"
+    },
+    {
+      "ref": "A1-27629-KC-CL",
+      "cn": "上侧刹车（铸件）",
+      "en": "Upper brake (material)"
+    }
+  ],
+  "FRN112ES_ZJ": [
+    {
+      "ref": "A3-35121-ZJG",
+      "cn": "蜗杆（追加工）",
+      "en": "蜗杆（追加工）"
+    },
+    {
+      "ref": "VGIS-ZZZJ50-52",
+      "cn": "送料机 VGI可移动夹头左夹",
+      "en": "送料机 VGI可移动夹头左夹"
+    },
+    {
+      "ref": "VGIS-ZZZJ51-52",
+      "cn": "送料机 VGI可移动夹头右夹",
+      "en": "送料机 VGI可移动夹头右夹"
+    }
+  ],
+  "BGS-5_5KVA_380/200V/220V_TMB": [
+    {
+      "ref": "0.05-0.1_0.2-0.3_0.45-0.6",
+      "cn": "压力表 1MPa 1/8或1/4",
+      "en": "Pressure Gauge 1MPa 1/8 or 1/4"
+    },
+    {
+      "ref": "015901BA",
+      "cn": "控制板（维修用）",
+      "en": "Control Board (forrepair)"
+    },
+    {
+      "ref": "045-02-02",
+      "cn": "高压接头",
+      "en": "High pressure nipple"
+    }
+  ],
+  "E4-03424": [
+    {
+      "ref": "E4-01805-A",
+      "cn": "航空插头安装板",
+      "en": "aviation connector mounting plate"
+    },
+    {
+      "ref": "E4-01836",
+      "cn": "L板",
+      "en": "L-shaped plate"
+    },
+    {
+      "ref": "E4-02037",
+      "cn": "钣金",
+      "en": "Sheet metal"
+    }
+  ],
+  "A1-49887/A1-49780-KD/A1-49782": [
+    {
+      "ref": "A1-25562-A",
+      "cn": "离合器套筒",
+      "en": "Clutch sleeve"
+    },
+    {
+      "ref": "A1-25612-A_P3-99925",
+      "cn": "连杆",
+      "en": "Conection"
+    },
+    {
+      "ref": "A1-27629-KC-CL",
+      "cn": "上侧刹车（铸件）",
+      "en": "Upper brake (material)"
+    }
+  ],
+  "KY4-A0164/KY4-A0165/KY4-A0166": [
+    {
+      "ref": "20x170x235_KY4-F0116",
+      "cn": "S45C精板（C1倒角）",
+      "en": "S45C plate(C1 chamfer)"
+    },
+    {
+      "ref": "A1-46066-C/KY4-A0168-A/K4-14256-JG",
+      "cn": "底座(加工)",
+      "en": "底座(加工)"
+    },
+    {
+      "ref": "KY4-081029",
+      "cn": "左侧钣金箱盖板",
+      "en": "Left duct cover"
+    }
+  ],
+  "A1-46066-C/KY4-A0168-C": [
+    {
+      "ref": "1200CW",
+      "cn": "水砂",
+      "en": "Water sand"
+    },
+    {
+      "ref": "1/2INCH-300PSI",
+      "cn": "PVC高压气管",
+      "en": "PVC high-pressure gas pipe"
+    },
+    {
+      "ref": "1/4-1/8_CU",
+      "cn": "铜外丝",
+      "en": "Copper outer nipple"
+    }
+  ],
+  "A1-48672-H/K4-26773/K3-17420": [
+    {
+      "ref": "1000H150G",
+      "cn": "同步带",
+      "en": "同步带"
+    },
+    {
+      "ref": "1020H150G",
+      "cn": "同步带",
+      "en": "Timing belt"
+    },
+    {
+      "ref": "1/2INCH-300PSI",
+      "cn": "PVC高压气管",
+      "en": "PVC high-pressure gas pipe"
+    }
+  ],
+  "HBPV-3D4-VD1-45A2-C2.2K-4P": [
+    {
+      "ref": "HBPV-3D4-VD1-45A2-C 2.2KW-4P(380V50HZ)/QTM31-25F-2.2-3-S1388-380V",
+      "cn": "ﾄﾖﾎﾟﾝﾌﾟ(2.2KW4P 端子箱左)/油泵马达(380V)",
+      "en": " pump motor"
+    },
+    {
+      "ref": "HBPV-3E4L-VD1-45A3-C _380V50HZ/QTM31-25F-4.0-3-S1388-G_380V",
+      "cn": "油泵马达(380V50Hz)",
+      "en": "pump(380V50Hz)"
+    },
+    {
+      "ref": "KQ2VD10-02S",
+      "cn": "双通用弯头",
+      "en": "Double Universal elbow"
+    }
+  ],
+  "XG8-C0003": [
+    {
+      "ref": "XB1-C0003",
+      "cn": "前左导柱护罩",
+      "en": "前左导柱护罩"
+    },
+    {
+      "ref": "XB2-C0003-A",
+      "cn": "加工油箱基座",
+      "en": "Oil tank base"
+    },
+    {
+      "ref": "XB8-C0003-A",
+      "cn": "盖板",
+      "en": "盖板"
+    }
+  ],
+  "KMP_CN_ELECTRICSHOCKHAZARDSTIC": [
+    {
+      "ref": "6001CN",
+      "cn": "滤毒盒",
+      "en": "Filter cartridge"
+    },
+    {
+      "ref": "CN-4-1/8",
+      "cn": "油管接头",
+      "en": "Oil hose nipple"
+    },
+    {
+      "ref": "CNHM05-6075-17_200V",
+      "cn": "滑块调节马达",
+      "en": "Motor"
+    }
+  ],
+  "1LE0003-IDB43-3AA4-4-15KW-380V": [
+    {
+      "ref": "1LE0003-1DB21-8AA4-ZN01_11KW_50HZ_200V",
+      "cn": "电机(200V)",
+      "en": "motor(200V)"
+    },
+    {
+      "ref": "1LE0003-1EB41-8AA4-ZN01_22KW-200V",
+      "cn": "电机(200V)",
+      "en": "Siemens motor(200V)"
+    },
+    {
+      "ref": "1LE0003-IDB41-8AA4-15KW-200V",
+      "cn": "电机(200V)",
+      "en": "motor(200V)"
+    }
+  ],
+  "KMP_CN_Do_not_open_the_door_wh": [
+    {
+      "ref": "6001CN",
+      "cn": "滤毒盒",
+      "en": "Filter cartridge"
+    },
+    {
+      "ref": "CN-4-1/8",
+      "cn": "油管接头",
+      "en": "Oil hose nipple"
+    },
+    {
+      "ref": "CNHM05-6075-17_200V",
+      "cn": "滑块调节马达",
+      "en": "Motor"
+    }
+  ],
+  "KMP_CN_Do_not_put_your_hands_i": [
+    {
+      "ref": "6001CN",
+      "cn": "滤毒盒",
+      "en": "Filter cartridge"
+    },
+    {
+      "ref": "CN-4-1/8",
+      "cn": "油管接头",
+      "en": "Oil hose nipple"
+    },
+    {
+      "ref": "CNHM05-6075-17_200V",
+      "cn": "滑块调节马达",
+      "en": "Motor"
+    }
+  ],
+  "KMP_CN_Clean_the_absorption_fi": [
+    {
+      "ref": "6001CN",
+      "cn": "滤毒盒",
+      "en": "Filter cartridge"
+    },
+    {
+      "ref": "CN-4-1/8",
+      "cn": "油管接头",
+      "en": "Oil hose nipple"
+    },
+    {
+      "ref": "CNHM05-6075-17_200V",
+      "cn": "滑块调节马达",
+      "en": "Motor"
+    }
+  ],
+  "KMP_CN_Replace_the_fitted_filt": [
+    {
+      "ref": "6001CN",
+      "cn": "滤毒盒",
+      "en": "Filter cartridge"
+    },
+    {
+      "ref": "CN-4-1/8",
+      "cn": "油管接头",
+      "en": "Oil hose nipple"
+    },
+    {
+      "ref": "CNHM05-6075-17_200V",
+      "cn": "滑块调节马达",
+      "en": "Motor"
+    }
+  ],
+  "PS208 0.25-0.15": [
+    {
+      "ref": "0.05-0.1_0.2-0.3_0.45-0.6",
+      "cn": "压力表 1MPa 1/8或1/4",
+      "en": "Pressure Gauge 1MPa 1/8 or 1/4"
+    },
+    {
+      "ref": "010-02-02",
+      "cn": "高压接头1/8",
+      "en": "High pressure nipple：1/8"
+    },
+    {
+      "ref": "010-02-04",
+      "cn": "高压接头",
+      "en": "High pressure nipple"
+    }
+  ],
+  "KMP_CN_Automation lubrication_s": [
+    {
+      "ref": "6001CN",
+      "cn": "滤毒盒",
+      "en": "Filter cartridge"
+    },
+    {
+      "ref": "CN-4-1/8",
+      "cn": "油管接头",
+      "en": "Oil hose nipple"
+    },
+    {
+      "ref": "CNHM05-6075-17_200V",
+      "cn": "滑块调节马达",
+      "en": "Motor"
+    }
+  ],
+  "A1-46066-C/A1-46137-/KY3-M0111": [
+    {
+      "ref": "1200CW",
+      "cn": "水砂",
+      "en": "Water sand"
+    },
+    {
+      "ref": "1/2INCH-300PSI",
+      "cn": "PVC高压气管",
+      "en": "PVC high-pressure gas pipe"
+    },
+    {
+      "ref": "1/4-1/8_CU",
+      "cn": "铜外丝",
+      "en": "Copper outer nipple"
+    }
+  ]
+}
